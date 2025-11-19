@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOTM Trading Cards - Mystical Collection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Shiny Background with Image -->
+    <div class="fog-container">
+        <div class="fog fog-1"></div>
+        <div class="fog fog-2"></div>
+        <div class="fog fog-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">LOTM Cards</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="cart.php">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to the Gray Fog</h2>
+            <p>Collect the most powerful cards from the Lord of the Mysteries universe</p>
+        </div>
+    </section>
+
+    <!-- 3D Card Slider Section -->
+    <section class="slider-section" id="collection">
+        <h2 class="section-title">Featured Cards</h2>
+        
+        <div class="slider-container">
+            <!-- Previous Button -->
+            <button class="slider-btn prev-btn" onclick="previousCard()">&#10094;</button>
+            
+            <!-- 3D Card Slider with 11 Cards -->
+            <div class="card-slider" id="cardSlider">
+                <!-- Card 1: Klein Moretti -->
+                <div class="card active" data-card-id="1">
+                    <div class="card-inner">
+                        <img src="images/klein-moretti.jpg" alt="Klein Moretti" class="card-image">
+                        <div class="card-info">
+                            <h3>Klein Moretti</h3>
+                            <p class="card-rarity">Legendary</p>
+                            <p class="card-price">$49.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Amon -->
+                <div class="card" data-card-id="2">
+                    <div class="card-inner">
+                        <img src="images/amon.jpg" alt="Amon" class="card-image">
+                        <div class="card-info">
+                            <h3>Amon</h3>
+                            <p class="card-rarity">Mythical</p>
+                            <p class="card-price">$59.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Audrey Hall -->
+                <div class="card" data-card-id="3">
+                    <div class="card-inner">
+                        <img src="images/audrey-hall.jpg" alt="Audrey Hall" class="card-image">
+                        <div class="card-info">
+                            <h3>Audrey Hall</h3>
+                            <p class="card-rarity">Epic</p>
+                            <p class="card-price">$39.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Alger Wilson -->
+                <div class="card" data-card-id="4">
+                    <div class="card-inner">
+                        <img src="images/alger-wilson.jpg" alt="Alger Wilson" class="card-image">
+                        <div class="card-info">
+                            <h3>Alger Wilson</h3>
+                            <p class="card-rarity">Rare</p>
+                            <p class="card-price">$29.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: The Fool -->
+                <div class="card" data-card-id="5">
+                    <div class="card-inner">
+                        <img src="images/the-fool.jpg" alt="The Fool" class="card-image">
+                        <div class="card-info">
+                            <h3>The Fool</h3>
+                            <p class="card-rarity">Divine</p>
+                            <p class="card-price">$99.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: True Creator -->
+                <div class="card" data-card-id="6">
+                    <div class="card-inner">
+                        <img src="images/true-creator.jpg" alt="True Creator" class="card-image">
+                        <div class="card-info">
+                            <h3>True Creator</h3>
+                            <p class="card-rarity">Great Old One</p>
+                            <p class="card-price">$149.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7: Adam -->
+                <div class="card" data-card-id="7">
+                    <div class="card-inner">
+                        <img src="images/adam.jpg" alt="Adam" class="card-image">
+                        <div class="card-info">
+                            <h3>Adam</h3>
+                            <p class="card-rarity">King of Angels</p>
+                            <p class="card-price">$99.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8: Celestial Worthy -->
+                <div class="card" data-card-id="8">
+                    <div class="card-inner">
+                        <img src="images/celestial-worthy.jpg" alt="Celestial Worthy" class="card-image">
+                        <div class="card-info">
+                            <h3>Celestial Worthy</h3>
+                            <p class="card-rarity">Old One</p>
+                            <p class="card-price">$199.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9: Evernight Goddess -->
+                <div class="card" data-card-id="9">
+                    <div class="card-inner">
+                        <img src="images/evernight-goddess.jpg" alt="Evernight Goddess" class="card-image">
+                        <div class="card-info">
+                            <h3>Evernight Goddess</h3>
+                            <p class="card-rarity">True God</p>
+                            <p class="card-price">$89.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10: Eternal Blazing Sun -->
+                <div class="card" data-card-id="10">
+                    <div class="card-inner">
+                        <img src="images/eternal-blazing-sun.jpg" alt="Eternal Blazing Sun" class="card-image">
+                        <div class="card-info">
+                            <h3>Eternal Blazing Sun</h3>
+                            <p class="card-rarity">True God</p>
+                            <p class="card-price">$89.99</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11: Lord of Storms -->
+                <div class="card" data-card-id="11">
+                    <div class="card-inner">
+                        <img src="images/lord-of-storms.jpg" alt="Lord of Storms" class="card-image">
+                        <div class="card-info">
+                            <h3>Lord of Storms</h3>
+                            <p class="card-rarity">True God</p>
+                            <p class="card-price">$89.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Next Button -->
+            <button class="slider-btn next-btn" onclick="nextCard()">&#10095;</button>
+        </div>
+
+        <!-- Card Action Button -->
+        <div class="card-action">
+            <button class="view-details-btn" onclick="viewCardDetails()">View Details & Purchase</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 LOTM Trading Cards. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/slider.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
